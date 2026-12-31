@@ -1,5 +1,8 @@
 # Free Tier Optimizer
 
+[![Skills.sh installs](https://skills-badge.vercel.app/badge/yoyo1248/free-tier-optimizer?label=installs)](https://skills.sh/?q=free-tier-optimizer)
+[![GitHub Stars](https://img.shields.io/github/stars/YoYo1248/free-tier-optimizer?style=flat)](https://github.com/YoYo1248/free-tier-optimizer/stargazers)
+
 **[中文使用指南](README.zh-CN.md) · [English](README.md)**
 
 How many people can use your app before you hit a free-tier limit? Which change would actually help them?
@@ -8,9 +11,17 @@ Free Tier Optimizer is a Codex skill for solo developers and small teams. Use it
 
 **中文用户可以直接用中文提问。** 这个技能帮你估算免费额度能支撑多少用户，找出最先触顶的平台，并决定先改哪里。[中文算例](docs/example.zh-CN.md) · [中文评估表](docs/report.zh-CN.md)
 
-## Try it
+## Quick install
 
-Copy the entire [free-tier-optimizer folder](skills/free-tier-optimizer) into your project's `.agents/skills/` directory, keeping the files inside it together. Start a new Codex session in that project and paste one of these prompts.
+With Node.js installed, run this from your project directory.
+
+```bash
+npx skills add YoYo1248/free-tier-optimizer --skill free-tier-optimizer
+```
+
+Start a new Codex session in that project and try a prompt below.
+
+**Manual install** — Copy the entire [free-tier-optimizer folder](skills/free-tier-optimizer) into your project's `.agents/skills/` directory, keeping the files inside it together.
 
 **Planning a product**
 
@@ -41,3 +52,7 @@ In this fictional example, bandwidth falls by 60% and capacity doubles. Compute 
 The skill starts with read-only analysis. It works with assumptions if you have no traffic yet. For an existing product, compare its estimates with aggregate usage in your provider dashboards. Never share credentials or personal records.
 
 [Skill instructions](skills/free-tier-optimizer/SKILL.md) · [Assessment template](skills/free-tier-optimizer/references/report.md)
+
+---
+
+The [install badge](https://github.com/JungHoonGhae/skills-badge) uses aggregate [Skills.sh](https://skills.sh/docs/faq) data. `available` means a count could not be retrieved. Manual installs and installs with telemetry disabled are excluded. Counts do not measure unique users.
