@@ -1,0 +1,4 @@
+interface:
+  display_name: "Free Tier Optimizer · 免费额度优化"
+  short_description: "Find the first free-tier bottleneck and estimate capacity"
+  default_prompt: "Use $free-tier-optimizer to estimate my app's free-tier capacity and recommend the first fix. Answer in the language of my request."
